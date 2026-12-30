@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+backend/data/
+backend/.venv/
+venv/
+
+# JavaScript / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+*.local
+
+# Editors and local settings
+.vscode/
+.idea/
+.env
+frontend/.env.local
+backend/.env
+*.log
